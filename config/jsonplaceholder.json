@@ -1,0 +1,11 @@
+{
+  "baseURL": "https://jsonplaceholder.typicode.com",
+  "sampleData": {
+    "posts": { "title": "foo", "body": "bar", "userId": 1 },
+    "comments": { "name": "test", "email": "test@example.com", "body": "nice" },
+    "albums": { "title": "new album", "userId": 1 },
+    "photos": { "albumId": 1, "title": "photo", "url": "http://example.com/1.jpg", "thumbnailUrl": "http://example.com/t1.jpg" },
+    "todos": { "userId": 1, "title": "new todo", "completed": false },
+    "users": { "name": "Test User", "username": "testuser", "email": "test@user.com" }
+  }
+}

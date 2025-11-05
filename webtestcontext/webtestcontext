@@ -1,0 +1,22 @@
+Develop a Playwright test automation framework with TypeScript that covers 7-10 endpoints from the JSONPlaceholder API.
+
+For each endpoint, you must test at least 2 different status codes (where multiple status codes are available).
+
+Note: You can choose the same endpoints as Task 1 or different ones - the choice is yours.
+
+Requirements:
+
+Choose 7-10 different endpoints from https://jsonplaceholder.typicode.com
+Each endpoint must test at least 2 different status codes
+The framework must utilize fixtures and follow a clean architecture pattern (similar to the GitHubAPI class we created in the workshop).
+Create API service class(es) for your chosen endpoints (e.g., PostsAPI, UsersAPI, TodosAPI) that follow the page object model pattern with fixtures, dynamic configuration management. create new classes or files wherever necessarry and you can make changes in playwright.config.json whenever necessarry.
+
+ 
+Test scripts should be clean and readable - avoid creating objects or making API calls directly within the test scripts.
+Use test hooks (beforeEach/beforeAll, afterEach/afterAll) for setup and cleanup operations where applicable.
+Use a JSON configuration file for test data or temporary storage during test execution.
+Handle environment values properly.
+Apply test parameterization to increase coverage where appropriate.
+Ensure that tests can be executed in parallel where possible.
+Each endpoint test must verify at least 2 different status codes (e.g., 200/201 success cases and 404 error cases).
+Include proper response validation - check status codes, response body structure, and key data fields.
